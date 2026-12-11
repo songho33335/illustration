@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Song Ho, illustrator and book designer. Selected illustrations, books and arts and culture design."><title>Song Ho · Illustration & Design</title>
+<style>
+:root{background:#fff;color:#171717;font:16px/1.5 Arial,sans-serif;--line:#d6d3ce;--muted:#575550}*{box-sizing:border-box}body{margin:0}a{color:inherit}button{font:inherit;color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #a63424;outline-offset:5px}.shell{display:grid;grid-template-columns:196px minmax(0,1fr);gap:clamp(24px,4vw,64px);max-width:1560px;margin:auto;padding:50px clamp(24px,4vw,64px)}aside{position:sticky;top:50px;align-self:start}.brand{font:400 47px/.89 Georgia,serif;letter-spacing:-.07em;text-decoration:none;display:block}.studio,.label{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.studio{margin:16px 0 42px}nav{display:grid;gap:11px;font-size:.94rem}nav a{text-decoration:none;width:fit-content}nav a[aria-current],nav a:hover{text-decoration:underline;text-underline-offset:5px}nav a[aria-current]{font-weight:bold}.aside-links{font-size:.84rem;margin:38px 0 0;color:var(--muted)}.aside-links a{display:block;width:fit-content}.intro{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 15px;padding-bottom:12px;border-bottom:1px solid var(--line)}h1,h2,p{margin:0}h1{font:normal 22px/1.1 Georgia,serif}h2{font:normal 2rem/1.2 Georgia,serif}.feature{display:grid;grid-template-columns:2fr 1fr;gap:15px;align-items:start;margin-bottom:16px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.col{display:grid;align-content:start;gap:17px}.tile{margin:0;min-width:0}.work{border:none;padding:0;background:none;width:100%;display:block;text-align:left;cursor:zoom-in}.work img,.modal-img{display:block;width:100%;height:auto;background:#f2f0ec}.work:hover img{opacity:.93}.caption{display:block;font-size:.87rem;margin-top:5px}.caption span{font-size:.76rem;color:var(--muted);margin-left:.45em}.section-copy{max-width:39rem;font-size:1.06rem}.section-copy p{margin:0 0 1.1em}.section-copy h2{margin:0 0 16px}.culture-grid{display:grid;grid-template-columns:minmax(0,480px);gap:18px}.footer{border-top:1px solid var(--line);margin-top:40px;padding-top:15px;font-size:.78rem;color:var(--muted)}dialog{border:0;padding:0;width:min(1000px,94vw);max-height:92vh;color:#171717}dialog::backdrop{background:#171717ce}.dialog-in{padding:clamp(16px,3vw,38px)}.close{display:block;margin:0 0 14px auto;border:1px solid var(--line);background:white;padding:6px 12px;cursor:pointer}.info{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin:0 0 16px}.info h2{font-size:1.55rem}.info p{color:var(--muted)}.modal-img+.modal-img{margin-top:16px}.origin{display:inline-block;margin-top:15px;font-size:.9rem}[hidden]{display:none!important}
+@media(max-width:760px){.shell{display:block;padding:26px 16px}aside{position:static;margin-bottom:25px}.brand{font-size:40px;line-height:1}.brand br{display:none}.studio{margin:8px 0 20px}nav{display:flex;gap:9px 19px;flex-wrap:wrap;font-size:.89rem}.aside-links{display:none}.feature,.gallery{gap:8px}.col{gap:10px}.caption{font-size:.75rem;line-height:1.2}.caption span{display:none}.label{font-size:.66rem}.intro{margin-bottom:9px}}@media (max-width:390px){.shell{padding-inline:12px}}
+</style></head><body>
+<div class="shell"><aside><a class="brand" href="#illustration">Song <br>Ho</a><p class="studio">Hooh Books · Incheon</p>
+<nav aria-label="Portfolio"><a href="#illustration">Illustration</a><a href="#culture">Arts &amp; Culture Design</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="aside-links"><a href="https://www.instagram.com/songho3335/">Instagram</a></div></aside>
+<main><section id="illustration"><header class="intro"><h1>Illustration</h1><p class="label">Selected work</p></header><div class="feature" id="feature"></div><div class="gallery" id="gallery"></div></section>
+<section id="culture" hidden><header class="intro"><h1>Arts &amp; Culture Design</h1><p class="label">Selected projects</p></header><div class="culture-grid" id="culture-work"></div></section>
+<section id="about" class="section-copy" hidden><h2>About Song Ho</h2><p>I’m an illustrator and book designer based in Incheon, South Korea. I run Hooh Books, an independent publishing studio.</p><p>Over the past ten years, I’ve illustrated book covers, picture books and work for newspapers and magazines. I draw all my illustrations digitally by hand, without generative AI.</p><p>I studied illustration at Kookmin University’s Graduate School of Design. My work was selected for American Illustration 39.</p><p>I also design book layouts and prepare files for print. <a href="#contact">Get in touch</a>.</p></section>
+<section id="contact" class="section-copy" hidden><h2>Contact</h2><p>For illustration, publishing or design enquiries, email <a href="mailto:songho3335@gmail.com">songho3335@gmail.com</a>.</p><p><a href="https://www.instagram.com/songho3335/">Instagram</a></p></section><footer class="footer">© Song Ho · Hooh Books</footer></main></div>
+<dialog id="detail" aria-labelledby="work-title"><div class="dialog-in"><form method="dialog"><button class="close">Close</button></form><div class="info"><h2 id="work-title"></h2><p id="work-role"></p></div><div id="work-images"></div><a id="work-source" class="origin" target="_blank" rel="noopener">View original portfolio entry</a></div></dialog>
+<script>
+const starter = {
+  "illustrations": [
+    {
+      "title": "The Exact Future",
+      "role": "Cover illustration",
+      "images": [
+        "/assets/the-exact-future.jpg",
+        "/assets/the-exact-future-2.jpg",
+        "/assets/the-exact-future-3.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/the-exact-future"
+    },
+    {
+      "title": "Alien Daddy",
+      "role": "Graphic novel",
+      "images": [
+        "/assets/alien-daddy.jpg",
+        "/assets/alien-daddy-2.jpg",
+        "/assets/alien-daddy-3.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/alien-daddy"
+    },
+    {
+      "title": "Ghost City",
+      "role": "Illustration",
+      "images": [
+        "/assets/personal-work.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/personal-work"
+    },
+    {
+      "title": "Mystery Stories from Yeongjongdo",
+      "role": "Illustration",
+      "images": [
+        "/assets/mystery-stories-from-yeongjongdo.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/mystery-stories-from-yeongjongdo"
+    },
+    {
+      "title": "Eight Moons",
+      "role": "Illustration",
+      "images": [
+        "/assets/d.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/eight-moons"
+    },
+    {
+      "title": "My Dog",
+      "role": "Illustration",
+      "images": [
+        "/assets/my-dog.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/my-dog"
+    },
+    {
+      "title": "Aliens and Acorns",
+      "role": "Book project",
+      "images": [
+        "/assets/aliens-and-acorns.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/aliens-and-acorns"
+    },
+    {
+      "title": "Come Back Soon",
+      "role": "Illustration",
+      "images": [
+        "/assets/come-back-soon.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/come-back-soon"
+    }
+  ],
+  "design": [
+    {
+      "title": "Bridge Market",
+      "role": "Poster design",
+      "images": [
+        "/assets/bridge-market-poster-design.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/bridge-market-poster-design"
+    }
+  ]
+};
+const sizes={"assets/alien-daddy-2.jpg": [600, 600], "assets/alien-daddy-3.jpg": [600, 600], "assets/alien-daddy.jpg": [600, 600], "assets/aliens-and-acorns.jpg": [600, 600], "assets/bridge-market-poster-design.jpg": [600, 600], "assets/come-back-soon.jpg": [600, 441], "assets/d.jpg": [600, 465], "assets/my-dog.jpg": [600, 423], "assets/mystery-stories-from-yeongjongdo.jpg": [600, 360], "assets/personal-work.jpg": [600, 600], "assets/the-exact-future-2.jpg": [600, 600], "assets/the-exact-future-3.jpg": [600, 400], "assets/the-exact-future.jpg": [600, 280]};
+const detail=document.querySelector('#detail');
+function asset(path) {
+  if(typeof path!=='string')return null;
+  const parts=path.replace(/^\//,'').split('/');
+  if(parts.length<2||parts[0]!=='assets'||parts.some(p=>!p||p==='.'||p==='..'))return null;
+  if(!/\.(avif|gif|jpe?g|png|webp)$/i.test(parts.at(-1)))return null;
+  return parts.map(encodeURIComponent).join('/');
+}
+function pic(path,alt,cls){
+  const i=document.createElement('img');i.src=path;i.alt=alt;i.className=cls||'';
+  if(sizes[path])[i.width,i.height]=sizes[path];return i;
+}
+function tile(work,eager=false){
+  const title=work.title, role=work.role||'', paths=work.images.map(asset).filter(Boolean);
+  if(!paths.length)return document.createDocumentFragment();
+  const f=document.createElement('figure');f.className='tile';
+  const b=document.createElement('button');b.className='work';b.type='button';
+  const img=pic(paths[0],title);if(!eager)img.loading='lazy';b.append(img);
+  const c=document.createElement('span');c.className='caption';c.textContent=title;
+  const m=document.createElement('span');m.textContent=role;c.append(m);b.append(c);f.append(b);
+  b.onclick=()=>{
+    document.querySelector('#work-title').textContent=title;
+    document.querySelector('#work-role').textContent=role;
+    document.querySelector('#work-images').replaceChildren(...paths.map((p,i)=>pic(p,i?title+' · additional view':title,'modal-img')));
+    const link=document.querySelector('#work-source');
+    link.hidden=true;link.removeAttribute('href');
+    try{const url=new URL(work.source);if(url.protocol==='https:'){link.href=url.href;link.hidden=false;}}catch{}
+    detail.showModal();
+  };
+  return f;
+}
+function render(collection){
+  const safe=list=>Array.isArray(list)?list.filter(w=>w&&typeof w.title==='string'&&Array.isArray(w.images)&&w.images.some(asset)):[];
+  const works=safe(collection.illustrations);
+  document.querySelector('#feature').replaceChildren(...works.slice(0,2).map(w=>tile(w,true)));
+  const cols=Array.from({length:3},()=>{const c=document.createElement('div');c.className='col';return c;});
+  works.slice(2).forEach((w,i)=>cols[i%3].append(tile(w)));
+  document.querySelector('#gallery').replaceChildren(...cols);
+  document.querySelector('#culture-work').replaceChildren(...safe(collection.design).map(w=>tile(w,true)));
+}
+const galleryReady=(async()=>{
+  let data=starter;
+  try{
+    const r=await fetch('./portfolio.json',{cache:'no-store'});
+    if(r.ok){const body=await r.json();if(Array.isArray(body.illustrations)&&Array.isArray(body.design))data=body;}
+  }catch{}
+  render(data);
+})();
+function go(){const key=location.hash.slice(1);const on=['illustration','culture','about','contact'].includes(key)?key:'illustration';document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==on);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));window.scrollTo(0,0)}window.addEventListener('hashchange',go);go();detail.addEventListener('click',e=>{if(e.target===detail)detail.close()});
+</script></body></html>

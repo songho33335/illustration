@@ -1,0 +1,23 @@
+media:
+  input: assets
+  output: /assets
+content:
+  - name: portfolio
+    label: 포트폴리오 작품 관리
+    type: file
+    path: portfolio.json
+    fields:
+      - name: illustrations
+        label: 일러스트 (맨 위 두 작품은 대표작)
+        type: object
+        list: true
+        fields: &work_fields
+          - {name: title, label: 작품 제목, type: string, required: true}
+          - {name: role, label: 작업 종류, type: string}
+          - {name: images, label: 이미지 (맨 위가 썸네일), type: image, list: true, required: true}
+          - {name: source, label: 기존 작품 링크 (선택), type: string}
+      - name: design
+        label: 문화·디자인 작품
+        type: object
+        list: true
+        fields: *work_fields

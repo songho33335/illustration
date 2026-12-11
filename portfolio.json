@@ -1,0 +1,82 @@
+{
+  "illustrations": [
+    {
+      "title": "The Exact Future",
+      "role": "Cover illustration",
+      "images": [
+        "/assets/the-exact-future.jpg",
+        "/assets/the-exact-future-2.jpg",
+        "/assets/the-exact-future-3.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/the-exact-future"
+    },
+    {
+      "title": "Alien Daddy",
+      "role": "Graphic novel",
+      "images": [
+        "/assets/alien-daddy.jpg",
+        "/assets/alien-daddy-2.jpg",
+        "/assets/alien-daddy-3.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/alien-daddy"
+    },
+    {
+      "title": "Ghost City",
+      "role": "Illustration",
+      "images": [
+        "/assets/personal-work.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/personal-work"
+    },
+    {
+      "title": "Mystery Stories from Yeongjongdo",
+      "role": "Illustration",
+      "images": [
+        "/assets/mystery-stories-from-yeongjongdo.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/mystery-stories-from-yeongjongdo"
+    },
+    {
+      "title": "Eight Moons",
+      "role": "Illustration",
+      "images": [
+        "/assets/d.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/eight-moons"
+    },
+    {
+      "title": "My Dog",
+      "role": "Illustration",
+      "images": [
+        "/assets/my-dog.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/my-dog"
+    },
+    {
+      "title": "Aliens and Acorns",
+      "role": "Book project",
+      "images": [
+        "/assets/aliens-and-acorns.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/aliens-and-acorns"
+    },
+    {
+      "title": "Come Back Soon",
+      "role": "Illustration",
+      "images": [
+        "/assets/come-back-soon.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/come-back-soon"
+    }
+  ],
+  "design": [
+    {
+      "title": "Bridge Market",
+      "role": "Poster design",
+      "images": [
+        "/assets/bridge-market-poster-design.jpg"
+      ],
+      "source": "https://songho3335.myportfolio.com/bridge-market-poster-design"
+    }
+  ]
+}
